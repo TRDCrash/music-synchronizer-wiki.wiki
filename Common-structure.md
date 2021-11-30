@@ -1,1 +1,1 @@
-![](https://github.com/TRDCrash/music-synchronizer-wiki/blob/main/%D0%91%D0%B5%D0%B7%D1%8B%D0%BC%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-2021-11-30-2028.png?raw=true)
+![](https://github.com/TRDCrash/music-synchronizer-wiki/blob/main/common%20structure.png?raw=true)
